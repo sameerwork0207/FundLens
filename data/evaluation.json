@@ -1,0 +1,12 @@
+[
+ {"query":"Who holds Infosys?","expected_intent":"stock_fund_houses"},
+ {"query":"Show SBI holdings","expected_intent":"fund_holdings"},
+ {"query":"Stocks shared by SBI and Nippon India?","expected_intent":"common_holdings"},
+ {"query":"Compare HDFC and ICICI Prudential","expected_intent":"common_holdings"},
+ {"query":"What is Infosys price?","expected_intent":"stock_price"},
+ {"query":"How did Reliance perform over the last year?","expected_intent":"stock_performance"},
+ {"query":"Who has Eternal?","expected_intent":"stock_fund_houses"},
+ {"query":"What does PPFAS hold?","expected_intent":"fund_holdings"},
+ {"query":"How did Infosys perform and who holds it?","expected_intent":"combined_research"},
+ {"query":"Explain the source disclosure period","expected_intent":"general_question"}
+]

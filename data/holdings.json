@@ -1,0 +1,1161 @@
+{
+  "disclosure_period": "October 2026",
+  "source_document": "holdings.pdf",
+  "fund_houses": {
+    "Motilal Oswal": {
+      "page": 1,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "Eternal"
+        },
+        {
+          "rank": 2,
+          "stock_name": "One 97 Communications (Paytm)"
+        },
+        {
+          "rank": 3,
+          "stock_name": "Kalyan Jewellers"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Multi Commodity Exchange of India"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Coforge"
+        },
+        {
+          "rank": 6,
+          "stock_name": "Sterlite Technologies"
+        },
+        {
+          "rank": 7,
+          "stock_name": "Shriram Finance"
+        },
+        {
+          "rank": 8,
+          "stock_name": "Bharat Electronics"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Persistent Systems"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Groww"
+        },
+        {
+          "rank": 11,
+          "stock_name": "BSE"
+        },
+        {
+          "rank": 12,
+          "stock_name": "Aditya Birla Capital"
+        },
+        {
+          "rank": 13,
+          "stock_name": "Samvardhana Motherson International"
+        },
+        {
+          "rank": 14,
+          "stock_name": "Premier Energies"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Waaree Energies"
+        },
+        {
+          "rank": 16,
+          "stock_name": "CG Power and Industrial Solutions"
+        },
+        {
+          "rank": 17,
+          "stock_name": "KEI Industries"
+        },
+        {
+          "rank": 18,
+          "stock_name": "Lenskart Solutions"
+        },
+        {
+          "rank": 19,
+          "stock_name": "Solar Industries India"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Hindustan Aeronautics"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Dixon Technologies"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Meesho"
+        },
+        {
+          "rank": 23,
+          "stock_name": "Ather Energy"
+        },
+        {
+          "rank": 24,
+          "stock_name": "Cemindia Projects"
+        },
+        {
+          "rank": 25,
+          "stock_name": "PTC Industries"
+        }
+      ]
+    },
+    "Nippon India": {
+      "page": 2,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "HDFC Bank"
+        },
+        {
+          "rank": 2,
+          "stock_name": "ICICI Bank"
+        },
+        {
+          "rank": 3,
+          "stock_name": "Axis Bank"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Reliance Industries"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Infosys"
+        },
+        {
+          "rank": 6,
+          "stock_name": "State Bank of India"
+        },
+        {
+          "rank": 7,
+          "stock_name": "NTPC"
+        },
+        {
+          "rank": 8,
+          "stock_name": "Larsen & Toubro"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Kotak Mahindra Bank"
+        },
+        {
+          "rank": 11,
+          "stock_name": "Eternal"
+        },
+        {
+          "rank": 12,
+          "stock_name": "ITC"
+        },
+        {
+          "rank": 13,
+          "stock_name": "Tata Consultancy Services"
+        },
+        {
+          "rank": 14,
+          "stock_name": "Bajaj Finance"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Mahindra & Mahindra"
+        },
+        {
+          "rank": 16,
+          "stock_name": "Sun Pharmaceutical Industries"
+        },
+        {
+          "rank": 17,
+          "stock_name": "Bharat Electronics"
+        },
+        {
+          "rank": 18,
+          "stock_name": "Coal India"
+        },
+        {
+          "rank": 19,
+          "stock_name": "Hindustan Unilever"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Power Grid Corporation of India"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Samvardhana Motherson International"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Trent"
+        },
+        {
+          "rank": 23,
+          "stock_name": "Multi Commodity Exchange of India"
+        },
+        {
+          "rank": 24,
+          "stock_name": "Oil and Natural Gas Corporation"
+        },
+        {
+          "rank": 25,
+          "stock_name": "HCL Technologies"
+        }
+      ]
+    },
+    "Quant": {
+      "page": 3,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "Aurobindo Pharma"
+        },
+        {
+          "rank": 2,
+          "stock_name": "Adani Enterprises"
+        },
+        {
+          "rank": 3,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Adani Green Energy"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Adani Power"
+        },
+        {
+          "rank": 6,
+          "stock_name": "Samvardhana Motherson International"
+        },
+        {
+          "rank": 7,
+          "stock_name": "HFCL"
+        },
+        {
+          "rank": 8,
+          "stock_name": "Jio Platforms"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Zydus Lifesciences"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Sona BLW Precision Forgings"
+        },
+        {
+          "rank": 11,
+          "stock_name": "ICICI Prudential AMC"
+        },
+        {
+          "rank": 12,
+          "stock_name": "Indus Towers"
+        },
+        {
+          "rank": 13,
+          "stock_name": "Adani Energy Solutions"
+        },
+        {
+          "rank": 14,
+          "stock_name": "ITC"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Divi's Laboratories"
+        },
+        {
+          "rank": 16,
+          "stock_name": "LG Electronics India"
+        },
+        {
+          "rank": 17,
+          "stock_name": "Lloyds Metals and Energy"
+        },
+        {
+          "rank": 18,
+          "stock_name": "Piramal Finance"
+        },
+        {
+          "rank": 19,
+          "stock_name": "RBL Bank"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Capri Global Capital"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Bharat Heavy Electricals"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Sun TV Network"
+        },
+        {
+          "rank": 23,
+          "stock_name": "Premier Energies"
+        },
+        {
+          "rank": 24,
+          "stock_name": "Tata Power"
+        },
+        {
+          "rank": 25,
+          "stock_name": "Anand Rathi Wealth"
+        }
+      ]
+    },
+    "Bandhan": {
+      "page": 4,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "HDFC Bank"
+        },
+        {
+          "rank": 2,
+          "stock_name": "ICICI Bank"
+        },
+        {
+          "rank": 3,
+          "stock_name": "Reliance Industries"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Kotak Mahindra Bank"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Infosys"
+        },
+        {
+          "rank": 6,
+          "stock_name": "Axis Bank"
+        },
+        {
+          "rank": 7,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 8,
+          "stock_name": "State Bank of India"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Larsen & Toubro"
+        },
+        {
+          "rank": 10,
+          "stock_name": "ICICI Lombard General Insurance"
+        },
+        {
+          "rank": 11,
+          "stock_name": "Tata Consultancy Services"
+        },
+        {
+          "rank": 12,
+          "stock_name": "Cholamandalam Financial Holdings"
+        },
+        {
+          "rank": 13,
+          "stock_name": "ITC"
+        },
+        {
+          "rank": 14,
+          "stock_name": "Eternal"
+        },
+        {
+          "rank": 15,
+          "stock_name": "One 97 Communications (Paytm)"
+        },
+        {
+          "rank": 16,
+          "stock_name": "Sobha"
+        },
+        {
+          "rank": 17,
+          "stock_name": "Maruti Suzuki India"
+        },
+        {
+          "rank": 18,
+          "stock_name": "Bajaj Finserv"
+        },
+        {
+          "rank": 19,
+          "stock_name": "LT Foods"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Sun Pharmaceutical Industries"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Power Finance Corporation"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Dr. Reddy's Laboratories"
+        },
+        {
+          "rank": 23,
+          "stock_name": "Glenmark Pharmaceuticals"
+        },
+        {
+          "rank": 24,
+          "stock_name": "HDFC Life Insurance"
+        },
+        {
+          "rank": 25,
+          "stock_name": "NTPC"
+        }
+      ]
+    },
+    "SBI": {
+      "page": 5,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "ICICI Bank"
+        },
+        {
+          "rank": 2,
+          "stock_name": "HDFC Bank"
+        },
+        {
+          "rank": 3,
+          "stock_name": "Reliance Industries"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Kotak Mahindra Bank"
+        },
+        {
+          "rank": 6,
+          "stock_name": "State Bank of India"
+        },
+        {
+          "rank": 7,
+          "stock_name": "Larsen & Toubro"
+        },
+        {
+          "rank": 8,
+          "stock_name": "Infosys"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Axis Bank"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Bajaj Finance"
+        },
+        {
+          "rank": 11,
+          "stock_name": "ITC"
+        },
+        {
+          "rank": 12,
+          "stock_name": "Tata Consultancy Services"
+        },
+        {
+          "rank": 13,
+          "stock_name": "Eternal"
+        },
+        {
+          "rank": 14,
+          "stock_name": "Sun Pharmaceutical Industries"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Mahindra & Mahindra"
+        },
+        {
+          "rank": 16,
+          "stock_name": "Adani Enterprises"
+        },
+        {
+          "rank": 17,
+          "stock_name": "Divi's Laboratories"
+        },
+        {
+          "rank": 18,
+          "stock_name": "Asian Paints"
+        },
+        {
+          "rank": 19,
+          "stock_name": "Tech Mahindra"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Tata Steel"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Maruti Suzuki India"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Titan Company"
+        },
+        {
+          "rank": 23,
+          "stock_name": "Hindustan Unilever"
+        },
+        {
+          "rank": 24,
+          "stock_name": "Adani Energy Solutions"
+        },
+        {
+          "rank": 25,
+          "stock_name": "InterGlobe Aviation (IndiGo)"
+        }
+      ]
+    },
+    "Parag Parikh (PPFAS)": {
+      "page": 6,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "HDFC Bank"
+        },
+        {
+          "rank": 2,
+          "stock_name": "Power Grid Corporation of India"
+        },
+        {
+          "rank": 3,
+          "stock_name": "ICICI Bank"
+        },
+        {
+          "rank": 4,
+          "stock_name": "ITC"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Coal India"
+        },
+        {
+          "rank": 6,
+          "stock_name": "Kotak Mahindra Bank"
+        },
+        {
+          "rank": 7,
+          "stock_name": "Bajaj Holdings & Investment"
+        },
+        {
+          "rank": 8,
+          "stock_name": "HCL Technologies"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Mahindra & Mahindra"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Infosys"
+        },
+        {
+          "rank": 11,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 12,
+          "stock_name": "DLF"
+        },
+        {
+          "rank": 13,
+          "stock_name": "Tata Consultancy Services"
+        },
+        {
+          "rank": 14,
+          "stock_name": "Axis Bank"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Maruti Suzuki India"
+        },
+        {
+          "rank": 16,
+          "stock_name": "Zydus Lifesciences"
+        },
+        {
+          "rank": 17,
+          "stock_name": "Cipla"
+        },
+        {
+          "rank": 18,
+          "stock_name": "Dr. Reddy's Laboratories"
+        },
+        {
+          "rank": 19,
+          "stock_name": "Indraprastha Gas"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Petronet LNG"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Zydus Wellness"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Indian Energy Exchange"
+        },
+        {
+          "rank": 23,
+          "stock_name": "E.I.D. Parry"
+        },
+        {
+          "rank": 24,
+          "stock_name": "Indus Towers"
+        },
+        {
+          "rank": 25,
+          "stock_name": "Mahanagar Gas"
+        }
+      ]
+    },
+    "ICICI Prudential": {
+      "page": 7,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "HDFC Bank"
+        },
+        {
+          "rank": 2,
+          "stock_name": "ICICI Bank"
+        },
+        {
+          "rank": 3,
+          "stock_name": "Reliance Industries"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Axis Bank"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 6,
+          "stock_name": "Larsen & Toubro"
+        },
+        {
+          "rank": 7,
+          "stock_name": "Infosys"
+        },
+        {
+          "rank": 8,
+          "stock_name": "Sun Pharmaceutical Industries"
+        },
+        {
+          "rank": 9,
+          "stock_name": "ITC"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Kotak Mahindra Bank"
+        },
+        {
+          "rank": 11,
+          "stock_name": "State Bank of India"
+        },
+        {
+          "rank": 12,
+          "stock_name": "Life Insurance Corporation of India"
+        },
+        {
+          "rank": 13,
+          "stock_name": "TVS Motor Company"
+        },
+        {
+          "rank": 14,
+          "stock_name": "NTPC"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Mahindra & Mahindra"
+        },
+        {
+          "rank": 16,
+          "stock_name": "Maruti Suzuki India"
+        },
+        {
+          "rank": 17,
+          "stock_name": "InterGlobe Aviation (IndiGo)"
+        },
+        {
+          "rank": 18,
+          "stock_name": "UltraTech Cement"
+        },
+        {
+          "rank": 19,
+          "stock_name": "Hindustan Unilever"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Eternal"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Bajaj Finserv"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Tata Steel"
+        },
+        {
+          "rank": 23,
+          "stock_name": "SBI Life Insurance"
+        },
+        {
+          "rank": 24,
+          "stock_name": "Dr. Reddy's Laboratories"
+        },
+        {
+          "rank": 25,
+          "stock_name": "Avenue Supermarts (DMart)"
+        }
+      ]
+    },
+    "HDFC": {
+      "page": 8,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "ICICI Bank"
+        },
+        {
+          "rank": 2,
+          "stock_name": "HDFC Bank"
+        },
+        {
+          "rank": 3,
+          "stock_name": "Axis Bank"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Kotak Mahindra Bank"
+        },
+        {
+          "rank": 6,
+          "stock_name": "State Bank of India"
+        },
+        {
+          "rank": 7,
+          "stock_name": "Reliance Industries"
+        },
+        {
+          "rank": 8,
+          "stock_name": "Eternal"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Larsen & Toubro"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Maruti Suzuki India"
+        },
+        {
+          "rank": 11,
+          "stock_name": "InterGlobe Aviation (IndiGo)"
+        },
+        {
+          "rank": 12,
+          "stock_name": "Infosys"
+        },
+        {
+          "rank": 13,
+          "stock_name": "HCL Technologies"
+        },
+        {
+          "rank": 14,
+          "stock_name": "SBI Life Insurance"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Eicher Motors"
+        },
+        {
+          "rank": 16,
+          "stock_name": "Federal Bank"
+        },
+        {
+          "rank": 17,
+          "stock_name": "Divi's Laboratories"
+        },
+        {
+          "rank": 18,
+          "stock_name": "Bosch"
+        },
+        {
+          "rank": 19,
+          "stock_name": "NTPC"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Sun Pharmaceutical Industries"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Aster DM Healthcare"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Hyundai Motor India"
+        },
+        {
+          "rank": 23,
+          "stock_name": "AU Small Finance Bank"
+        },
+        {
+          "rank": 24,
+          "stock_name": "United Spirits"
+        },
+        {
+          "rank": 25,
+          "stock_name": "IPCA Laboratories"
+        }
+      ]
+    },
+    "Mirae Asset": {
+      "page": 9,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "HDFC Bank"
+        },
+        {
+          "rank": 2,
+          "stock_name": "ICICI Bank"
+        },
+        {
+          "rank": 3,
+          "stock_name": "Reliance Industries"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Axis Bank"
+        },
+        {
+          "rank": 6,
+          "stock_name": "Laurus Labs"
+        },
+        {
+          "rank": 7,
+          "stock_name": "State Bank of India"
+        },
+        {
+          "rank": 8,
+          "stock_name": "Infosys"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Eternal"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Larsen & Toubro"
+        },
+        {
+          "rank": 11,
+          "stock_name": "Mahindra & Mahindra"
+        },
+        {
+          "rank": 12,
+          "stock_name": "Maruti Suzuki India"
+        },
+        {
+          "rank": 13,
+          "stock_name": "Tata Consultancy Services"
+        },
+        {
+          "rank": 14,
+          "stock_name": "Sun Pharmaceutical Industries"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Kotak Mahindra Bank"
+        },
+        {
+          "rank": 16,
+          "stock_name": "Delhivery"
+        },
+        {
+          "rank": 17,
+          "stock_name": "Steel Authority of India"
+        },
+        {
+          "rank": 18,
+          "stock_name": "SBI Life Insurance"
+        },
+        {
+          "rank": 19,
+          "stock_name": "ITC"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Bajaj Finance"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Hero MotoCorp"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Divi's Laboratories"
+        },
+        {
+          "rank": 23,
+          "stock_name": "Vishal Mega Mart"
+        },
+        {
+          "rank": 24,
+          "stock_name": "Lupin"
+        },
+        {
+          "rank": 25,
+          "stock_name": "Hindalco Industries"
+        }
+      ]
+    },
+    "Invesco": {
+      "page": 10,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "ICICI Bank"
+        },
+        {
+          "rank": 2,
+          "stock_name": "Eternal"
+        },
+        {
+          "rank": 3,
+          "stock_name": "Prestige Estates Projects"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Max Healthcare Institute"
+        },
+        {
+          "rank": 5,
+          "stock_name": "InterGlobe Aviation (IndiGo)"
+        },
+        {
+          "rank": 6,
+          "stock_name": "Sai Life Sciences"
+        },
+        {
+          "rank": 7,
+          "stock_name": "Federal Bank"
+        },
+        {
+          "rank": 8,
+          "stock_name": "HDFC Bank"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Meesho"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Larsen & Toubro"
+        },
+        {
+          "rank": 11,
+          "stock_name": "Global Health (Medanta)"
+        },
+        {
+          "rank": 12,
+          "stock_name": "CP Plus (Aditya Infotech)"
+        },
+        {
+          "rank": 13,
+          "stock_name": "BSE"
+        },
+        {
+          "rank": 14,
+          "stock_name": "Axis Bank"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 16,
+          "stock_name": "Trent"
+        },
+        {
+          "rank": 17,
+          "stock_name": "Reliance Industries"
+        },
+        {
+          "rank": 18,
+          "stock_name": "IndusInd Bank"
+        },
+        {
+          "rank": 19,
+          "stock_name": "ABB India"
+        },
+        {
+          "rank": 20,
+          "stock_name": "State Bank of India"
+        },
+        {
+          "rank": 21,
+          "stock_name": "L&T; Finance"
+        },
+        {
+          "rank": 22,
+          "stock_name": "Cholamandalam Investment and Finance Company"
+        },
+        {
+          "rank": 23,
+          "stock_name": "AU Small Finance Bank"
+        },
+        {
+          "rank": 24,
+          "stock_name": "Manipal Hospitals"
+        },
+        {
+          "rank": 25,
+          "stock_name": "Multi Commodity Exchange of India"
+        }
+      ]
+    },
+    "Kotak Mahindra": {
+      "page": 11,
+      "holdings": [
+        {
+          "rank": 1,
+          "stock_name": "HDFC Bank"
+        },
+        {
+          "rank": 2,
+          "stock_name": "ICICI Bank"
+        },
+        {
+          "rank": 3,
+          "stock_name": "State Bank of India"
+        },
+        {
+          "rank": 4,
+          "stock_name": "Eternal"
+        },
+        {
+          "rank": 5,
+          "stock_name": "Reliance Industries"
+        },
+        {
+          "rank": 6,
+          "stock_name": "Bharti Airtel"
+        },
+        {
+          "rank": 7,
+          "stock_name": "Axis Bank"
+        },
+        {
+          "rank": 8,
+          "stock_name": "Bharat Electronics"
+        },
+        {
+          "rank": 9,
+          "stock_name": "Larsen & Toubro"
+        },
+        {
+          "rank": 10,
+          "stock_name": "Infosys"
+        },
+        {
+          "rank": 11,
+          "stock_name": "Solar Industries India"
+        },
+        {
+          "rank": 12,
+          "stock_name": "Maruti Suzuki India"
+        },
+        {
+          "rank": 13,
+          "stock_name": "Hero MotoCorp"
+        },
+        {
+          "rank": 14,
+          "stock_name": "Jindal Steel"
+        },
+        {
+          "rank": 15,
+          "stock_name": "Bajaj Finance"
+        },
+        {
+          "rank": 16,
+          "stock_name": "NTPC"
+        },
+        {
+          "rank": 17,
+          "stock_name": "Sun Pharmaceutical Industries"
+        },
+        {
+          "rank": 18,
+          "stock_name": "SRF"
+        },
+        {
+          "rank": 19,
+          "stock_name": "Tech Mahindra"
+        },
+        {
+          "rank": 20,
+          "stock_name": "Fortis Healthcare"
+        },
+        {
+          "rank": 21,
+          "stock_name": "Mphasis"
+        },
+        {
+          "rank": 22,
+          "stock_name": "InterGlobe Aviation (IndiGo)"
+        },
+        {
+          "rank": 23,
+          "stock_name": "Shriram Finance"
+        },
+        {
+          "rank": 24,
+          "stock_name": "UltraTech Cement"
+        },
+        {
+          "rank": 25,
+          "stock_name": "IPCA Laboratories"
+        }
+      ]
+    }
+  }
+}
