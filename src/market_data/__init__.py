@@ -1,0 +1,1 @@
+"""Cached Yahoo Finance access."""

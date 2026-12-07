@@ -1,4 +1,5 @@
 import json, re, unicodedata
+from difflib import SequenceMatcher
 from pathlib import Path
 
 ALIASES = {
@@ -40,7 +41,36 @@ class Portfolio:
    if norm(alias) in q:
     for name in names:
      if norm(name)==norm(target) or norm(name).startswith(norm(target)+' '): return name
+  # Resolve exact supported companies before typo-tolerant matching, which can
+  # otherwise match an unrelated short holding name.
+  from src.stock_data import resolve_company
+  known=resolve_company(query)
+  if known: return known[0]
+  # Handle common spelling errors and words concatenated with the company name.
+  compact=re.sub(r'[^a-z0-9]','',q)
+  candidates=[]
+  for name in names:
+   candidates.append((norm(name),name))
+  for alias,target in ALIASES.items():
+   for name in names:
+    if norm(name)==norm(target) or norm(name).startswith(norm(target)+' '): candidates.append((norm(alias),name))
+  best=(0.0,None)
+  for label,name in candidates:
+   if len(label)<4: continue
+   target=re.sub(r'[^a-z0-9]','',label)
+   for start in range(max(1,len(compact)-len(target)+1)):
+    fragment=compact[start:start+len(target)]
+    score=SequenceMatcher(None,fragment,target).ratio()
+    if score>best[0]: best=(score,name)
+  if best[0]>=0.80: return best[1]
   return None
+ def stock_names(self,query):
+  """Return all mentioned disclosed stock names in longest-name-first order."""
+  q=norm(query)
+  names={h['stock_name'] for f in self.data['fund_houses'].values() for h in f['holdings']}
+  direct=[name for name in sorted(names,key=lambda x:len(norm(x)),reverse=True) if norm(name) and norm(name) in q]
+  resolved=self.stock_name(query)
+  return ([resolved] if resolved else []) + [name for name in direct if name!=resolved]
  def by_fund(self,fund):
   if fund not in self.data['fund_houses']: raise KeyError(fund)
   return [h['stock_name'] for h in self.data['fund_houses'][fund]['holdings']]

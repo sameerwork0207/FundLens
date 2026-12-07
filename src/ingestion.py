@@ -1,13 +1,16 @@
 from __future__ import annotations
 import json, re
+import hashlib
+from datetime import datetime, timezone
 from pathlib import Path
-import pymupdf as fitz
+from .models.schemas import EvidenceItem
 
 PERIOD = "October 2026"
 HEADER = re.compile(r"^(Motilal Oswal|Nippon India|Quant|Bandhan|SBI|Parag Parikh \(PPFAS\)|ICICI Prudential|HDFC|Mirae Asset|Invesco|Kotak Mahindra)$", re.I)
 
 def parse_pdf(pdf_path: str | Path) -> dict:
     """Parse one numbered holdings page per fund house; fail closed on malformed data."""
+    import pymupdf as fitz
     doc = fitz.open(pdf_path)
     result = {"disclosure_period": PERIOD, "source_document": Path(pdf_path).name, "fund_houses": {}}
     for page_no, page in enumerate(doc, 1):
@@ -42,6 +45,33 @@ def build(pdf_path: str | Path, output_path: str | Path) -> dict:
     Path(output_path).parent.mkdir(parents=True, exist_ok=True)
     Path(output_path).write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
     return data
+
+def ingest_uploaded_pdf(source_name: str, content: bytes, chunk_size: int = 1100) -> tuple[str, list[EvidenceItem], bool]:
+    """Extract searchable page chunks and tables while deduplicating by content hash.
+
+    The digest is content based so renaming the same report cannot multiply evidence.
+    """
+    import pymupdf as fitz
+    digest = hashlib.sha256(content).hexdigest()
+    doc = fitz.open(stream=content, filetype="pdf")
+    uploaded_at = datetime.now(timezone.utc).isoformat()
+    evidence: list[EvidenceItem] = []
+    for page_number, page in enumerate(doc, 1):
+        text = page.get_text("text").strip()
+        tables: list[str] = []
+        try:
+            for table in page.find_tables().tables:
+                tables.append("\n".join(" | ".join(str(cell or "") for cell in row) for row in table.extract()))
+        except Exception:
+            # Table detection differs by PDF; page text remains a useful fallback.
+            pass
+        full_text = "\n".join(part for part in [text, *tables] if part)
+        for offset in range(0, len(full_text), chunk_size):
+            chunk = full_text[offset:offset + chunk_size].strip()
+            if chunk:
+                evidence.append(EvidenceItem(chunk, "uploaded_pdf", source_name, {"doc_hash": digest, "page": page_number, "uploaded_at": uploaded_at}))
+    doc.close()
+    return digest, evidence, bool(evidence)
 
 if __name__ == "__main__":
     from pathlib import Path

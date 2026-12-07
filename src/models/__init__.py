@@ -1,0 +1,1 @@
+"""Shared FundLens domain schemas."""

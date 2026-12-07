@@ -13,7 +13,7 @@ def generate(query, context):
         result = client.chat.completions.create(
             model=model,
             messages=[
-                {'role': 'system', 'content': 'Answer accurately using only supplied context. Distinguish portfolio disclosure facts from Yahoo market data. If information is missing, say so.'},
+                {'role': 'system', 'content': 'Answer accurately using only supplied context. Distinguish portfolio disclosure facts from Yahoo market data. Do not call tools or emit tool-call JSON; market lookups are executed by the application and supplied as context. If information is missing, say so.'},
                 {'role': 'user', 'content': f'Question: {query}\n\nContext:\n{context}'},
             ],
             temperature=0.1,
